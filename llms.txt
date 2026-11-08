@@ -1,0 +1,14 @@
+# otelkit
+
+> Tracing and telemetry initialization for Rust: OpenTelemetry, OTLP export,
+> Sentry integration, and structured logging wired together by a single
+> `init()` call, replacing boilerplate tracing and telemetry setup.
+
+## Docs
+
+- [README.md](README.md): init semantics, exporter wiring, usage.
+- [REQUIREMENTS.md](REQUIREMENTS.md): numbered requirements REQ-OTL-001..203 with test traceability.
+- [THREAT-MODEL.md](THREAT-MODEL.md): threat model and security mitigations.
+- [COVERAGE-NOTES.md](COVERAGE-NOTES.md): coverage notes and exclusions.
+- [SECURITY.md](SECURITY.md): security policy.
+- [CHANGELOG.md](CHANGELOG.md): release history.

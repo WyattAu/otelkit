@@ -90,3 +90,14 @@ Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or [MIT L
 ## Security
 
 Threat model: [THREAT-MODEL.md](THREAT-MODEL.md).
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Init semantics, exporters, usage (normative) | `README.md` |
+| Requirements REQ-OTL-001..203 + traceability | `REQUIREMENTS.md` |
+| Threat model | `THREAT-MODEL.md` |
+| Coverage notes | `COVERAGE-NOTES.md` |
+| Security policy | `SECURITY.md` |
+| Release history | `CHANGELOG.md` |
