@@ -1,0 +1,14 @@
+# otelkit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [otelkit](https://docs.rs/otelkit): v?, 
+
+## Docs
+
+- [otelkit site](https://otelkit.wyattau.com/)
+- [Source](https://github.com/WyattAu/otelkit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
