@@ -1,10 +1,10 @@
 # otelkit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Tracing and telemetry initialization for Rust: OpenTelemetry, OTLP export, Sentry integration, and structured logging. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [otelkit](https://docs.rs/otelkit): v?, 
+- [otelkit](https://docs.rs/otelkit): v3.0.1, Tracing and telemetry initialization for Rust: OpenTelemetry, OTLP export, Sentry integration, and structured logging
 
 ## Docs
 
